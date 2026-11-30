@@ -14,25 +14,21 @@ A web application for agile estimation. Team members join a shared room, vote pr
 - GitHub Copilot licence and the GitHub Copilot Chat extension installed in VS Code
 - Any modern web browser
 
-Preflight check:
-
-
-Both commands must succeed, and Copilot Chat must reply to `Hello`.
+Preflight check: Copilot Chat must reply to `Hello`.
 
 ## Getting started
 
 1. Clone the repository.
+2. Open it in VS Code.
+3. Open Copilot Chat and start working with the agent.
 
 ## Project structure
 
 | Path | Contents |
 |---|---|
 | `docs/` | Project documentation, including the [API contract](docs/api-contract.md) |
-| `tools/` | Developer tooling |
-
-## API contract
-
-The [API contract](docs/api-contract.md) describes the WebSocket protocol, room and voting behaviour, and the `/health` route. It is the fixed interface between the frontend and the backend; the frontend integrates with it and does not change it.
+| `.agents/skills/` | Agent skills |
+| `AGENTS.md` | Instructions for AI agents working in this repository |
 
 ## Deployment
 
@@ -40,4 +36,5 @@ The application is built as a static site and deployed to GitHub Pages.
 
 ## How we work
 
-- Any frontend tech stack can be used, as long as it builds to a static site deployable to GitHub Pages.
+- Build the entire application as a single HTML file containing all HTML, CSS, and JavaScript.
+- Do not use frameworks (such as React), build systems, bundlers, or preprocessors — use plain HTML, CSS, and vanilla JavaScript only.
