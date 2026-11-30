@@ -1,11 +1,9 @@
 # dependencies
 node_modules/
 
-# temporary backlog files
-.backlog/breakdowns/
-.backlog/local/
-.backlog/remote/
-.backlog/breakdown-notes/
+# local backlog files (keep config tracked)
+.backlog/**
+!.backlog/config.json
 
 # other
 .DS_Store
