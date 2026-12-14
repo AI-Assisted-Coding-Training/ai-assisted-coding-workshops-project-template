@@ -27,7 +27,7 @@ Preflight check: Copilot Chat must reply to `Hello`.
 | Path | Contents |
 |---|---|
 | `docs/` | Project documentation, including the [API contract](docs/api-contract.md) |
-| `.agents/skills/` | Agent skills |
+| `.agents/skills/` | Agent skills, including [Pirate Pull Requests](.agents/skills/pirate-pull-request/SKILL.md) |
 | `AGENTS.md` | Instructions for AI agents working in this repository |
 
 ## Deployment
